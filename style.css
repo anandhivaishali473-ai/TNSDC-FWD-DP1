@@ -1,0 +1,231 @@
+/* Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: "Poppins", sans-serif;
+
+  line-height: 1.6;
+
+  background: #f9f9f9;
+
+  color: #333;
+
+}
+
+/* Navbar */
+
+header {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 15px 50px;
+
+  position: sticky;
+
+  top: 0;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+.logo {
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+}
+
+.nav-links {
+
+  list-style: none;
+
+  display: flex;
+
+}
+
+.nav-links li {
+
+  margin: 0 15px;
+
+}
+
+.nav-links a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+
+}
+
+.nav-links a:hover {
+
+  color: #00bcd4;
+
+}
+
+/* Hero */
+
+.hero {
+
+  height: 80vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+
+              url('assets/bg.jpg') center/cover no-repeat;
+
+  color: #fff;
+
+  text-align: center;
+
+}
+
+.hero h2 {
+
+  font-size: 36px;
+
+}
+
+.hero span {
+
+  color: #00bcd4;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 10px 20px;
+
+  background: #00bcd4;
+
+  color: #fff;
+
+  border-radius: 5px;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+
+}
+
+.btn:hover {
+
+  background: #0288a7;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 50px;
+
+  text-align: center;
+
+}
+
+h2 {
+
+  margin-bottom: 20px;
+
+  font-size: 28px;
+
+  color: #222;
+
+}
+
+/* Skills */
+
+.skills-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+
+  gap: 15px;
+
+}
+
+.skill {
+
+  background: #00bcd4;
+
+  color: white;
+
+  padding: 15px;
+
+  border-radius: 8px;
+
+  transition: transform 0.3s;
+
+}
+
+.skill:hover {
+
+  transform: scale(1.1);
+
+}
+
+/* Projects */
+
+.project-card {
+
+  background: #fff;
+
+  padding: 20px;
+
+  margin: 15px auto;
+
+  border-radius: 8px;
+
+  max-width: 500px;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #333;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+
+}
